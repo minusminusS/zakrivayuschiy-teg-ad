@@ -73,13 +73,27 @@
   object-position: center;
 }
 
-.filter-gray { filter: grayscale(0.8); }
-.filter-saturated { filter: saturate(1.7); }
-.filter-sepia { filter: sepia(0.55); }
-.filter-hue { filter: hue-rotate(35deg); }
-.filter-inverted { filter: invert(0.22); }
-.filter-blur { filter: blur(1.3px); }
-.filter-mix { filter: contrast(1.2) saturate(1.18); }
+.filter-gray {
+  filter: grayscale(0.8);
+}
+.filter-saturated {
+  filter: saturate(1.7);
+}
+.filter-sepia {
+  filter: sepia(0.55);
+}
+.filter-hue {
+  filter: hue-rotate(35deg);
+}
+.filter-inverted {
+  filter: invert(0.22);
+}
+.filter-blur {
+  filter: blur(1.3px);
+}
+.filter-mix {
+  filter: contrast(1.2) saturate(1.18);
+}
 
 .card__label {
   position: absolute;
@@ -230,7 +244,14 @@
 }
 
 @media (width <= 375px) {
-  .card__label { inset-inline-end: 11px; }
-  .save-button { flex-direction: column; }
-  .save-button .disk-icon { inline-size: 28px; block-size: 28px; }
+  .card__label {
+    inset-inline-end: 11px;
+  }
+  .save-button {
+    flex-direction: column;
+  }
+  .save-button .disk-icon {
+    inline-size: 28px;
+    block-size: 28px;
+  }
 }
